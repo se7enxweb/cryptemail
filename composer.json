@@ -1,6 +1,6 @@
 {
-    "name": "xrow/cryptemail",
-    "description": "eZ Publish legacy extension providing cryptemail",
+    "name": "se7enxweb/cryptemail",
+    "description": "Obfuscates email addresses in Exponential pages to protect them from spam harvesters.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "minimum-stability": "dev",

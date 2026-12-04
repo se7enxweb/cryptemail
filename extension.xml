@@ -2,7 +2,7 @@
 <software>
     <metadata>
         <name>eZ Publish Crypt Email Legacy Extension</name>
-        <version>1.0.3</version>
+        <version>1.0.4</version>
         <status>approved</status>
         <copyright>Copyright (C) 2005-2017 xrow GmbH</copyright>
         <license>GNU General Public License v2.0</license>
